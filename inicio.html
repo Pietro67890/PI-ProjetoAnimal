@@ -13,30 +13,35 @@
     <header>
         <h1>FaunaGrid</h1>
         <nav id="menuPrincipal">
-            <a href="inicio.html">Início</a>
-            <a href="explorarAnimais.html">Explorar animais</a>
-            <a href="sobre.html">Sobre nós</a>
+          <ul>
+            <li><button><a href="explorarAnimais.html">Explorar animais</a></button></li>
+            <li><button><a href="sobre.html">Sobre nós</a></button></li><
+          </ul>  
+            
         </nav>
     </header>
 
     <main>
 
-        <section id="Início_Seção1">
+        <section class="secao1">
 
-            <div class="div1_Seção1(inicio)">
+            <div class="conhecaVidaAnimal">
                 <p>Site informativo sobre animais</p>
                 <h1><strong>Conheça a vida animal, um cartão de cada vez</strong></h1>
                 <p>O FaunaGrid reúne 9 animais divididos em carnívoros, herbívoros e onívoros. Descubra onde vivem, o que comem e o que os torna especiais. </p>
                 <button> Explorar animais </button>
             </div>
 
-            <div class="div2_Seção1">
-                <img src="Colocar_Imagem_Aqui" alt="">
+            <div class="fotos">
+                <img src="https://marketplace.canva.com/6nemw/MAHT9C6nemw/1/tl/canva-le%C3%A3o-macho-em-p%C3%A9%2C-olhando-para-a-direita%2C-com-fundo-transparente.-MAHT9C6nemw.png" alt="">
+                <img src="https://marketplace.canva.com/6nemw/MAHT9C6nemw/1/tl/canva-le%C3%A3o-macho-em-p%C3%A9%2C-olhando-para-a-direita%2C-com-fundo-transparente.-MAHT9C6nemw.png" alt="">
+                <img src="https://marketplace.canva.com/6nemw/MAHT9C6nemw/1/tl/canva-le%C3%A3o-macho-em-p%C3%A9%2C-olhando-para-a-direita%2C-com-fundo-transparente.-MAHT9C6nemw.png" alt="">
+
             </div>
 
         </section>
 
-        <section id="Início_Seção2">
+        <section id="secao2'">
 
             <div class="div1_Seção2">
                 <h4>Mais de 1 milhão</h4>
@@ -70,3 +75,85 @@
 </body>
 
 </html>
+
+
+
+
+
+
+
+
+
+
+
+
+body{
+    margin: 10px 350px;
+    background-color: rgb(34, 41, 34);
+}
+
+header{
+    display: flex;
+    justify-content: space-between  ;
+    width: 100%;
+    color: aliceblue;
+}
+ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+
+}
+
+ul button{
+
+    border-radius: 10px;
+    background-color: rgb(48, 71, 45);;
+    color: inherit;
+    text-decoration: none;
+    padding: 10px;
+}
+
+ul button a {
+    color: aliceblue;
+    text-decoration: none;
+}
+  
+
+
+
+.secao1{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    
+        
+}
+
+
+
+.conhecaVidaAnimal{
+    background-color: rgb(48, 71, 45);
+    padding: 20px;
+    margin-right: 10px;
+    font-size: x-large;
+    border-radius: 20px;
+    color: aliceblue;
+}
+
+.fotos{
+    background-color: rgb(48, 71, 45);
+    align-items: center ;
+    padding-left: 30px ;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border-radius: 20px;
+
+
+}
+
+.fotos img{
+    width: 170px;
+    align-items: center;
+    
+}
+
