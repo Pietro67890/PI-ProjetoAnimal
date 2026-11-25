@@ -1,163 +1,357 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Onívoros</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça 6 animais onívoros: urso-pardo, porco, macaco-prego, chimpanzé, lobo-guará e avestruz. Veja habitat, alimentação, expectativa de vida e curiosidades.">
+    <title>Onívoros | FaunaGrid</title>
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <!-- ===================== CABEÇALHO ===================== -->
-  <header class="cabecalho">
-    <a href="explorarAnimais.html"><button>Explorar Animais.</button></a>
-  </header>
+    <!-- Link de acessibilidade -->
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
 
-  <main>
-   <div>
-    <h1>Herbívoro</h1>
-    <p>Animais que se alimentam principalmente carnes, plantas e outros alimentos.</p>
-  </div>
+    <!-- ===================== CABEÇALHO ===================== -->
+    <header class="cabecalho">
+        <a class="logo" href="inicio.html">FaunaGrid</a>
+        <nav class="menu-principal" aria-label="Menu principal">
+            <ul>
+                <li><a href="inicio.html">Início</a></li>
+                <li><a href="explorarAnimais.html">Explorar animais</a></li>
+                <li><a href="glossario.html">Glossário</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <!-- ===================== ANIMAL 1: URSO-PARDO ===================== -->
-    <section class="animal">
+    <main id="conteudo">
 
-      <!-- Espaço da foto: a imagem será adicionada manualmente depois -->
-      <div class="foto">
-        <!-- <img src="" alt="Urso-pardo"> -->
-        <small>Foto: Urso-pardo</small>
-      </div>
+        <!-- ===================== INTRODUÇÃO ===================== -->
+        <section class="secao-introducao" aria-labelledby="titulo-principal">
+            <div class="bento bento-grande cartao">
+                <h1 id="titulo-principal">Onívoros</h1>
+                <p>Animais que se alimentam de plantas, carne e outros alimentos.</p>
+                <p>O estado de conservação de cada animal segue a Lista Vermelha da IUCN.</p>
+            </div>
+        </section>
 
-      <!-- Informações do animal -->
-      <div class="info">
+        <!-- ===================== ÍNDICE ===================== -->
+        <nav class="indice" aria-label="Animais desta página">
+            <ul>
+                <li><a href="#urso-pardo">Urso-pardo</a></li>
+                <li><a href="#porco">Porco</a></li>
+                <li><a href="#macaco-prego">Macaco-prego</a></li>
+                <li><a href="#chimpanze">Chimpanzé</a></li>
+                <li><a href="#lobo-guara">Lobo-guará</a></li>
+                <li><a href="#avestruz">Avestruz</a></li>
+            </ul>
+        </nav>
 
-        <!-- Caixa de título: nome, nome científico e frase de destaque -->
-        <div class="titulo">
-          <h2>Urso-pardo</h2>
-          <p class="cientifico">Nome científico: <em>Ursus arctos</em></p>
-          <p class="destaque">Forte e pesado, come desde frutas até peixes.</p>
+        <!-- ===================== ANIMAL 1: URSO-PARDO ===================== -->
+        <article class="animal" id="urso-pardo">
+
+            <figure class="animal-foto">
+                <img src="imagens/urso-pardo.jpg" alt="Urso-pardo em pé em uma floresta" width="600" height="400" loading="lazy">
+                <figcaption>Urso-pardo</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Urso-pardo</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Ursus arctos</i></p>
+                <span class="selo">Onívoro</span>
+                <p class="destaque">Forte e pesado, come desde frutas até peixes.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Florestas, montanhas e tundras da América do Norte, Europa e Ásia.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Come frutas, raízes, insetos, peixes como o salmão e carne de pequenos animais.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>De 20 a 25 anos na natureza.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Pesa de cerca de 80 a 600 kg, conforme a região e o sexo. Os machos são maiores.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Pouco preocupante (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>América do Norte, Europa e Ásia.</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>Passa o inverno em um sono profundo chamado hibernação.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>Antes do inverno, o urso-pardo come muito para acumular gordura, que serve de energia durante a hibernação.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== ANIMAL 2: PORCO ===================== -->
+        <article class="animal" id="porco">
+
+            <figure class="animal-foto">
+                <img src="imagens/porco.jpg" alt="Porco rosado em uma fazenda" width="600" height="400" loading="lazy">
+                <figcaption>Porco</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Porco</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Sus scrofa domesticus</i></p>
+                <span class="selo">Onívoro</span>
+                <p class="destaque">Muito inteligente, descende do javali selvagem.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Vive em fazendas no mundo todo. Seu ancestral, o javali, habita florestas da Europa e da Ásia.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Come grãos, raízes, frutas, insetos e restos de plantas.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>De 10 a 15 anos.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Varia muito conforme a raça: um adulto pesa de cerca de 100 a mais de 300 kg.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Não avaliado, por ser um animal doméstico. O javali, seu ancestral, é pouco preocupante (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>Todos, exceto a Antártida.</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>É considerado um dos animais mais inteligentes.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>Os porcos têm poucas glândulas de suor, por isso rolam na lama para se refrescar e se proteger do sol.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== ANIMAL 3: MACACO-PREGO ===================== -->
+        <article class="animal" id="macaco-prego">
+
+            <figure class="animal-foto">
+                <img src="imagens/macaco-prego.jpg" alt="Macaco-prego sentado em um galho" width="600" height="400" loading="lazy">
+                <figcaption>Macaco-prego</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Macaco-prego</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Sapajus apella</i></p>
+                <span class="selo">Onívoro</span>
+                <p class="destaque">Esperto e curioso, usa pedras como ferramentas.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Florestas da América do Sul, incluindo grande parte do Brasil.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Come frutas, sementes, insetos e pequenos animais.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>De 15 a 25 anos na natureza e mais em cativeiro.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Pesa de cerca de 1,5 a 4,5 kg, e os machos são maiores que as fêmeas.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Pouco preocupante (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>América do Sul.</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>Usa pedras para quebrar nozes e sementes duras.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>Os filhotes aprendem a usar as pedras observando os adultos do grupo.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== ANIMAL 4: CHIMPANZÉ ===================== -->
+        <article class="animal" id="chimpanze">
+
+            <figure class="animal-foto">
+                <img src="imagens/chimpanze.jpg" alt="Chimpanzé sentado olhando para a frente" width="600" height="400" loading="lazy">
+                <figcaption>Chimpanzé</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Chimpanzé</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Pan troglodytes</i></p>
+                <span class="selo">Onívoro</span>
+                <p class="destaque">Um dos parentes vivos mais próximos dos seres humanos.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Florestas e savanas da África central e ocidental.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Come frutas, folhas, sementes e insetos. Às vezes caça pequenos animais, como macacos.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>De cerca de 30 a 40 anos na natureza e mais em cativeiro.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Os machos pesam de cerca de 40 a 70 kg e as fêmeas, de cerca de 27 a 50 kg.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Em perigo (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>África.</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>Usa gravetos como ferramenta para pescar cupins nos ninhos.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>Os chimpanzés vivem em comunidades grandes e se comunicam com gestos, sons e expressões do rosto.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== ANIMAL 5: LOBO-GUARÁ ===================== -->
+        <article class="animal" id="lobo-guara">
+
+            <figure class="animal-foto">
+                <img src="imagens/lobo-guara.jpg" alt="Lobo-guará de pernas longas e pelagem avermelhada no cerrado" width="600" height="400" loading="lazy">
+                <figcaption>Lobo-guará</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Lobo-guará</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Chrysocyon brachyurus</i></p>
+                <span class="selo">Onívoro</span>
+                <p class="destaque">O maior canídeo da América do Sul, de pernas muito longas.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Cerrado e campos abertos da América do Sul, principalmente no Brasil.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Come pequenos mamíferos, aves, insetos e muitas frutas, como a lobeira, também chamada de fruta-do-lobo.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>De cerca de 12 a 15 anos, principalmente em cativeiro.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Pesa de cerca de 20 a 30 kg e tem cerca de 90 cm de altura nos ombros.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Quase ameaçado (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>América do Sul.</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>Apesar do nome, não é um lobo de verdade: pertence a um gênero só dele.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>O lobo-guará é o animal que aparece na nota brasileira de 200 reais.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== ANIMAL 6: AVESTRUZ ===================== -->
+        <article class="animal" id="avestruz">
+
+            <figure class="animal-foto">
+                <img src="imagens/avestruz.jpg" alt="Avestruz de pescoço longo em uma savana" width="600" height="400" loading="lazy">
+                <figcaption>Avestruz</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Avestruz</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Struthio camelus</i></p>
+                <span class="selo">Onívoro</span>
+                <p class="destaque">A maior ave do mundo, que não voa mas corre muito rápido.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Savanas e áreas semiáridas da África.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Come principalmente plantas e sementes, mas também insetos e pequenos animais.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>De cerca de 30 a 40 anos.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Mede de cerca de 1,8 a 2,8 m de altura e pesa de cerca de 90 a 150 kg.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Pouco preocupante (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>África.</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>Pode correr a cerca de 70 km/h.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>O avestruz bota o maior ovo entre todas as aves atuais, que pesa em torno de 1,4 kg.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== PRÓXIMA CATEGORIA ===================== -->
+        <nav class="proxima-categoria" aria-label="Navegação entre categorias">
+            <a href="explorarAnimais.html">Voltar para Explorar animais</a>
+            <a class="botao" href="carnivoros.html">Voltar ao início das categorias: Carnívoros</a>
+        </nav>
+
+    </main>
+
+    <!-- ===================== RODAPÉ ===================== -->
+    <footer class="rodape">
+        <div class="rodape-bloco">
+            <p class="rodape-logo">FaunaGrid</p>
+            <p>Projeto acadêmico da disciplina de Programação Web, 2º semestre de 2026.</p>
         </div>
 
-        <!-- Card: Habitat -->
-        <div class="card">
-          <h3>Habitat</h3>
-          <p>Florestas, montanhas e tundras da América do Norte, Europa e Ásia.</p>
+        <nav class="rodape-bloco" aria-label="Links do rodapé">
+            <h2>Navegação</h2>
+            <ul>
+                <li><a href="inicio.html">Início</a></li>
+                <li><a href="explorarAnimais.html">Explorar animais</a></li>
+                <li><a href="glossario.html">Glossário</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="rodape-bloco">
+            <h2>Créditos das imagens</h2>
+            <p>Preencher com o autor e a fonte de cada imagem utilizada.</p>
         </div>
-
-        <!-- Card: Alimentação -->
-        <div class="card claro">
-          <h3>Alimentação</h3>
-          <p>Come frutas, raízes, insetos, peixes como o salmão e carne de pequenos animais.</p>
-        </div>
-
-        <!-- Card: Expectativa de vida -->
-        <div class="card">
-          <h3>Expectativa de vida</h3>
-          <p>De 20 a 25 anos na natureza.</p>
-        </div>
-
-        <!-- Card: Curiosidade -->
-        <div class="card claro">
-          <h3>Curiosidade</h3>
-          <p>Passa o inverno em um sono profundo chamado hibernação.</p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ===================== ANIMAL 2: PORCO ===================== -->
-    <section class="animal">
-
-      <!-- Espaço da foto: a imagem será adicionada manualmente depois -->
-      <div class="foto">
-        <!-- <img src="" alt="Porco"> -->
-        <small>Foto: Porco</small>
-      </div>
-
-      <!-- Informações do animal -->
-      <div class="info">
-
-        <!-- Caixa de título: nome, nome científico e frase de destaque -->
-        <div class="titulo">
-          <h2>Porco</h2>
-          <p class="cientifico">Nome científico: <em>Sus scrofa domesticus</em></p>
-          <p class="destaque">Muito inteligente, descende do javali selvagem.</p>
-        </div>
-
-        <!-- Card: Habitat -->
-        <div class="card">
-          <h3>Habitat</h3>
-          <p>Vive em fazendas no mundo todo. Seu ancestral, o javali, habita florestas da Europa e da Ásia.</p>
-        </div>
-
-        <!-- Card: Alimentação -->
-        <div class="card claro">
-          <h3>Alimentação</h3>
-          <p>Come grãos, raízes, frutas, insetos e restos de plantas.</p>
-        </div>
-
-        <!-- Card: Expectativa de vida -->
-        <div class="card">
-          <h3>Expectativa de vida</h3>
-          <p>De 10 a 15 anos.</p>
-        </div>
-
-        <!-- Card: Curiosidade -->
-        <div class="card claro">
-          <h3>Curiosidade</h3>
-          <p>É considerado um dos animais mais inteligentes.</p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ===================== ANIMAL 3: MACACO-PREGO ===================== -->
-    <section class="animal">
-
-      <!-- Espaço da foto: a imagem será adicionada manualmente depois -->
-      <div class="foto">
-        <!-- <img src="" alt="Macaco-prego"> -->
-        <small>Foto: Macaco-prego</small>
-      </div>
-
-      <!-- Informações do animal -->
-      <div class="info">
-
-        <!-- Caixa de título: nome, nome científico e frase de destaque -->
-        <div class="titulo">
-          <h2>Macaco-prego</h2>
-          <p class="cientifico">Nome científico: <em>Sapajus apella</em></p>
-          <p class="destaque">Esperto e curioso, usa pedras como ferramentas.</p>
-        </div>
-
-        <!-- Card: Habitat -->
-        <div class="card">
-          <h3>Habitat</h3>
-          <p>Florestas da América do Sul, incluindo grande parte do Brasil.</p>
-        </div>
-
-        <!-- Card: Alimentação -->
-        <div class="card claro">
-          <h3>Alimentação</h3>
-          <p>Come frutas, sementes, insetos e pequenos animais.</p>
-        </div>
-
-        <!-- Card: Expectativa de vida -->
-        <div class="card">
-          <h3>Expectativa de vida</h3>
-          <p>De 15 a 25 anos na natureza e mais em cativeiro.</p>
-        </div>
-
-        <!-- Card: Curiosidade -->
-        <div class="card claro">
-          <h3>Curiosidade</h3>
-          <p>Usa pedras para quebrar nozes e sementes duras.</p>
-        </div>
-
-      </div>
-    </section>
-
-  </main>
+    </footer>
 
 </body>
 </html>

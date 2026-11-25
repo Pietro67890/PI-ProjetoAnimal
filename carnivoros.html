@@ -1,166 +1,357 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Carnívoros.</title>
-  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça 6 animais carnívoros: leão, tigre, onça-pintada, lobo-cinzento, tubarão-branco e harpia. Veja habitat, alimentação, expectativa de vida e curiosidades.">
+    <title>Carnívoros | FaunaGrid</title>
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- Link de acessibilidade -->
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
 
-  <!-- ===================== CABEÇALHO ===================== -->
-  <header class="cabecalho">
-    <a href="explorarAnimais.html"><button>Explorar Animais</button></a>
-  </header>
+    <!-- ===================== CABEÇALHO ===================== -->
+    <header class="cabecalho">
+        <a class="logo" href="inicio.html">FaunaGrid</a>
+        <nav class="menu-principal" aria-label="Menu principal">
+            <ul>
+                <li><a href="inicio.html">Início</a></li>
+                <li><a href="explorarAnimais.html">Explorar animais</a></li>
+                <li><a href="glossario.html">Glossário</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <main>
+    <main id="conteudo">
 
-     <div>
-    <h1>Carnívoros</h1>
-    <p>Animais que se alimentam principalmente de carne.</p>
-  </div>
+        <!-- ===================== INTRODUÇÃO ===================== -->
+        <section class="secao-introducao" aria-labelledby="titulo-principal">
+            <div class="bento bento-grande cartao">
+                <h1 id="titulo-principal">Carnívoros</h1>
+                <p>Animais que se alimentam principalmente de carne.</p>
+                <p>O estado de conservação de cada animal segue a Lista Vermelha da IUCN.</p>
+            </div>
+        </section>
 
-    <!-- ===================== ANIMAL 1: LEÃO ===================== -->
-    <section class="animal">
+        <!-- ===================== ÍNDICE ===================== -->
+        <nav class="indice" aria-label="Animais desta página">
+            <ul>
+                <li><a href="#leao">Leão</a></li>
+                <li><a href="#tigre">Tigre</a></li>
+                <li><a href="#onca-pintada">Onça-pintada</a></li>
+                <li><a href="#lobo-cinzento">Lobo-cinzento</a></li>
+                <li><a href="#tubarao-branco">Tubarão-branco</a></li>
+                <li><a href="#harpia">Harpia</a></li>
+            </ul>
+        </nav>
 
-      <!-- Espaço da foto: a imagem será adicionada manualmente depois -->
-      <div class="foto">
-        <!-- <img src="" alt="Leão"> -->
-        <small>Foto: Leão</small>
-      </div>
+        <!-- ===================== ANIMAL 1: LEÃO ===================== -->
+        <article class="animal" id="leao">
 
-      <!-- Informações do animal -->
-      <div class="info">
+            <figure class="animal-foto">
+                <img src="imagens/leao.jpg" alt="Leão macho de juba farta na savana" width="600" height="400" loading="lazy">
+                <figcaption>Leão</figcaption>
+            </figure>
 
-        <!-- Caixa de título: nome, nome científico e frase de destaque -->
-        <div class="titulo">
-          <h2>Leão</h2>
-          <p class="cientifico">Nome científico: <em>Panthera leo</em></p>
-          <p class="destaque">O único felino que vive em grupos, chamados de bandos.</p>
+            <div class="animal-info">
+                <h2>Leão</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Panthera leo</i></p>
+                <span class="selo">Carnívoro</span>
+                <p class="destaque">O único felino que vive em grupos, chamados de bandos.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Savanas e pradarias da África subsaariana. Uma pequena população vive na floresta de Gir, na Índia.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Caça zebras, gnus, búfalos e antílopes. As fêmeas fazem a maior parte da caça.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>De 10 a 14 anos na natureza e até cerca de 20 anos em cativeiro.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Machos de 150 a 250 kg e fêmeas de 120 a 180 kg.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Vulnerável (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>África e Ásia.</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>É o único felino que vive em grupos sociais.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>O rugido do leão pode ser ouvido a vários quilômetros de distância, o que ajuda o bando a marcar seu território.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== ANIMAL 2: TIGRE ===================== -->
+        <article class="animal" id="tigre">
+
+            <figure class="animal-foto">
+                <img src="imagens/tigre.jpg" alt="Tigre de listras alaranjadas caminhando na floresta" width="600" height="400" loading="lazy">
+                <figcaption>Tigre</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Tigre</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Panthera tigris</i></p>
+                <span class="selo">Carnívoro</span>
+                <p class="destaque">O maior felino do mundo, conhecido pelas listras únicas.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Florestas tropicais, manguezais e florestas frias da Ásia, da Índia à Sibéria.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Come cervos, javalis e búfalos. Caça sozinho, geralmente ao anoitecer.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>De 10 a 15 anos na natureza e mais de 20 anos em cativeiro.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Pesa de cerca de 75 a 300 kg, conforme a subespécie e o sexo.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Em perigo (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>Ásia.</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>As listras de cada tigre são únicas, como uma impressão digital.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>Ao contrário da maioria dos felinos, o tigre gosta de água e nada muito bem, o que o ajuda a se refrescar e a caçar.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== ANIMAL 3: ONÇA-PINTADA ===================== -->
+        <article class="animal" id="onca-pintada">
+
+            <figure class="animal-foto">
+                <img src="imagens/onca-pintada.jpg" alt="Onça-pintada de pelagem manchada em meio à vegetação" width="600" height="400" loading="lazy">
+                <figcaption>Onça-pintada</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Onça-pintada</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Panthera onca</i></p>
+                <span class="selo">Carnívoro</span>
+                <p class="destaque">O maior felino das Américas, forte e ótima nadadora.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Florestas e áreas alagadas, do México ao norte da Argentina, como a Amazônia e o Pantanal.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Caça capivaras, jacarés, peixes e veados.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>De 12 a 15 anos na natureza e mais de 20 anos em cativeiro.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Pesa de 56 a 96 kg, podendo passar de 100 kg no Pantanal.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Quase ameaçada (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>América.</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>Tem uma das mordidas mais fortes entre os felinos.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>As manchas em forma de rosetas da onça-pintada têm pontos no centro, o que a diferencia do leopardo.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== ANIMAL 4: LOBO-CINZENTO ===================== -->
+        <article class="animal" id="lobo-cinzento">
+
+            <figure class="animal-foto">
+                <img src="imagens/lobo-cinzento.jpg" alt="Lobo-cinzento em uma floresta com neve" width="600" height="400" loading="lazy">
+                <figcaption>Lobo-cinzento</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Lobo-cinzento</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Canis lupus</i></p>
+                <span class="selo">Carnívoro</span>
+                <p class="destaque">Vive e caça em alcateias, trabalhando em equipe.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Florestas, tundras e campos do hemisfério norte.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Caça alces, cervos e outros grandes mamíferos, geralmente em grupo. Também come animais menores.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>De 6 a 8 anos na natureza e até cerca de 15 anos em cativeiro.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Mede de 1 a 1,6 m sem a cauda e, na maioria dos casos, pesa de 30 a 50 kg.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Pouco preocupante (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>América do Norte, Europa e Ásia.</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>Vive em alcateias, que costumam ser grupos familiares formados por um casal e seus filhotes.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>Os lobos se comunicam por uivos, que podem ser ouvidos a vários quilômetros de distância em áreas abertas.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== ANIMAL 5: TUBARÃO-BRANCO ===================== -->
+        <article class="animal" id="tubarao-branco">
+
+            <figure class="animal-foto">
+                <img src="imagens/tubarao-branco.jpg" alt="Tubarão-branco nadando no oceano" width="600" height="400" loading="lazy">
+                <figcaption>Tubarão-branco</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Tubarão-branco</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Carcharodon carcharias</i></p>
+                <span class="selo">Carnívoro</span>
+                <p class="destaque">Um dos maiores peixes predadores do mundo.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Águas costeiras e oceânicas temperadas e subtropicais.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Come focas, leões-marinhos, golfinhos, peixes grandes e restos de baleias.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>Estima-se que viva 30 anos ou mais, podendo chegar a cerca de 70.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Mede em média de 4 a 5 m e pesa de 700 a 1.100 kg. Fêmeas grandes podem ser maiores.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Vulnerável (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>Todos os oceanos.</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>Tem várias fileiras de dentes, que são substituídos ao longo da vida.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>Como outros tubarões, ele tem órgãos sensoriais no focinho que detectam os campos elétricos fracos gerados pelos animais.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== ANIMAL 6: HARPIA ===================== -->
+        <article class="animal" id="harpia">
+
+            <figure class="animal-foto">
+                <img src="imagens/harpia.jpg" alt="Harpia, ave de rapina de penas cinza e crista, pousada em um galho" width="600" height="400" loading="lazy">
+                <figcaption>Harpia</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Harpia</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Harpia harpyja</i></p>
+                <span class="selo">Carnívoro</span>
+                <p class="destaque">Também chamada de gavião-real, é a maior e mais poderosa águia das Américas.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Florestas tropicais, do sul do México ao norte da Argentina.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Caça preguiças, macacos, quatis e aves grandes nas copas das árvores.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>Estima-se de 25 a 35 anos na natureza.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Pesa de 4 a 9 kg (a fêmea é maior) e tem cerca de 2 m com as asas abertas.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Vulnerável (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>América (Central e do Sul).</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>Suas garras podem passar de 10 cm de comprimento.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>A harpia faz o ninho no alto de grandes árvores e costuma criar só um filhote a cada dois ou três anos.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== PRÓXIMA CATEGORIA ===================== -->
+        <nav class="proxima-categoria" aria-label="Navegação entre categorias">
+            <a href="explorarAnimais.html">Voltar para Explorar animais</a>
+            <a class="botao" href="herbivoros.html">Próxima categoria: Herbívoros</a>
+        </nav>
+
+    </main>
+
+    <!-- ===================== RODAPÉ ===================== -->
+    <footer class="rodape">
+        <div class="rodape-bloco">
+            <p class="rodape-logo">FaunaGrid</p>
+            <p>Projeto acadêmico da disciplina de Programação Web, 2º semestre de 2026.</p>
         </div>
 
-        <!-- Card: Habitat -->
-        <div class="card">
-          <h3>Habitat</h3>
-          <p>Savanas e pradarias da África subsaariana. Uma pequena população vive na floresta de Gir, na Índia.</p>
+        <nav class="rodape-bloco" aria-label="Links do rodapé">
+            <h2>Navegação</h2>
+            <ul>
+                <li><a href="inicio.html">Início</a></li>
+                <li><a href="explorarAnimais.html">Explorar animais</a></li>
+                <li><a href="glossario.html">Glossário</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="rodape-bloco">
+            <h2>Créditos das imagens</h2>
+            <p>Preencher com o autor e a fonte de cada imagem utilizada.</p>
         </div>
-
-        <!-- Card: Alimentação -->
-        <div class="card claro">
-          <h3>Alimentação</h3>
-          <p>Caça zebras, gnus, búfalos e antílopes. As fêmeas fazem a maior parte da caça.</p>
-        </div>
-
-        <!-- Card: Expectativa de vida -->
-        <div class="card">
-          <h3>Expectativa de vida</h3>
-          <p>De 10 a 14 anos na natureza e até cerca de 20 anos em cativeiro.</p>
-        </div>
-
-        <!-- Card: Curiosidade -->
-        <div class="card claro">
-          <h3>Curiosidade</h3>
-          <p>É o único felino que vive em grupos sociais.</p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ===================== ANIMAL 2: TIGRE ===================== -->
-    <section class="animal">
-
-      <!-- Espaço da foto: a imagem será adicionada manualmente depois -->
-      <div class="foto">
-        <!-- <img src="" alt="Tigre"> -->
-        <small>Foto: Tigre</small>
-      </div>
-
-      <!-- Informações do animal -->
-      <div class="info">
-
-        <!-- Caixa de título: nome, nome científico e frase de destaque -->
-        <div class="titulo">
-          <h2>Tigre</h2>
-          <p class="cientifico">Nome científico: <em>Panthera tigris</em></p>
-          <p class="destaque">O maior felino do mundo, conhecido pelas listras únicas.</p>
-        </div>
-
-        <!-- Card: Habitat -->
-        <div class="card">
-          <h3>Habitat</h3>
-          <p>Florestas tropicais, manguezais e florestas frias da Ásia, da Índia à Sibéria.</p>
-        </div>
-
-        <!-- Card: Alimentação -->
-        <div class="card claro">
-          <h3>Alimentação</h3>
-          <p>Come cervos, javalis e búfalos. Caça sozinho, geralmente ao anoitecer.</p>
-        </div>
-
-        <!-- Card: Expectativa de vida -->
-        <div class="card">
-          <h3>Expectativa de vida</h3>
-          <p>De 10 a 15 anos na natureza e mais de 20 anos em cativeiro.</p>
-        </div>
-
-        <!-- Card: Curiosidade -->
-        <div class="card claro">
-          <h3>Curiosidade</h3>
-          <p>As listras de cada tigre são únicas, como uma impressão digital.</p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ===================== ANIMAL 3: ONÇA-PINTADA ===================== -->
-    <section class="animal">
-
-      <!-- Espaço da foto: a imagem será adicionada manualmente depois -->
-      <div class="foto">
-        <!-- <img src="" alt="Onça-pintada"> -->
-        <small>Foto: Onça-pintada</small>
-      </div>
-
-      <!-- Informações do animal -->
-      <div class="info">
-
-        <!-- Caixa de título: nome, nome científico e frase de destaque -->
-        <div class="titulo">
-          <h2>Onça-pintada</h2>
-          <p class="cientifico">Nome científico: <em>Panthera onca</em></p>
-          <p class="destaque">O maior felino das Américas, forte e ótima nadadora.</p>
-        </div>
-
-        <!-- Card: Habitat -->
-        <div class="card">
-          <h3>Habitat</h3>
-          <p>Florestas e áreas alagadas, do México ao norte da Argentina, como a Amazônia e o Pantanal.</p>
-        </div>
-
-        <!-- Card: Alimentação -->
-        <div class="card claro">
-          <h3>Alimentação</h3>
-          <p>Caça capivaras, jacarés, peixes e veados.</p>
-        </div>
-
-        <!-- Card: Expectativa de vida -->
-        <div class="card">
-          <h3>Expectativa de vida</h3>
-          <p>De 12 a 15 anos na natureza e mais de 20 anos em cativeiro.</p>
-        </div>
-
-        <!-- Card: Curiosidade -->
-        <div class="card claro">
-          <h3>Curiosidade</h3>
-          <p>Tem uma das mordidas mais fortes entre os felinos.</p>
-        </div>
-
-      </div>
-    </section>
-
-  </main>
+    </footer>
 
 </body>
 </html>

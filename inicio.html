@@ -1,159 +1,214 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FaunaGrid: site informativo sobre 18 animais divididos em carnívoros, herbívoros e onívoros. Descubra onde vivem, o que comem e o que os torna especiais.">
+    <title>Início | FaunaGrid</title>
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
     <link rel="stylesheet" href="style.css">
-
-    <title>Página Principal.</title>
 </head>
 
 <body>
 
-    <header>
-        <h1>FaunaGrid</h1>
-        <nav id="menuPrincipal">
-          <ul>
-            <li><button><a href="explorarAnimais.html">Explorar animais</a></button></li>
-            <li><button><a href="sobre.html">Sobre nós</a></button></li><
-          </ul>  
-            
+    <!-- Link de acessibilidade -->
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- ===================== CABEÇALHO ===================== -->
+    <header class="cabecalho">
+        <a class="logo" href="inicio.html">FaunaGrid</a>
+        <nav class="menu-principal" aria-label="Menu principal">
+            <ul>
+                <li><a href="inicio.html" aria-current="page">Início</a></li>
+                <li><a href="explorarAnimais.html">Explorar animais</a></li>
+                <li><a href="glossario.html">Glossário</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
         </nav>
     </header>
 
-    <main>
+    <main id="conteudo">
 
-        <section class="secao1">
+        <!-- ===================== HERO ===================== -->
+        <section class="secao-hero bento-grade" aria-labelledby="titulo-principal">
 
-            <div class="conhecaVidaAnimal">
-                <p>Site informativo sobre animais</p>
-                <h1><strong>Conheça a vida animal, um cartão de cada vez</strong></h1>
-                <p>O FaunaGrid reúne 9 animais divididos em carnívoros, herbívoros e onívoros. Descubra onde vivem, o que comem e o que os torna especiais. </p>
-                <button> Explorar animais </button>
+            <div class="bento bento-grande hero-texto">
+                <p class="chamada">Site informativo sobre animais</p>
+                <h1 id="titulo-principal">Conheça a vida animal, um cartão de cada vez</h1>
+                <p>O FaunaGrid reúne 18 animais divididos em carnívoros, herbívoros e onívoros. Descubra onde vivem, o que comem e o que os torna especiais.</p>
+                <a class="botao" href="explorarAnimais.html">Explorar animais</a>
             </div>
 
-            <div class="fotos">
-                <img src="https://marketplace.canva.com/6nemw/MAHT9C6nemw/1/tl/canva-le%C3%A3o-macho-em-p%C3%A9%2C-olhando-para-a-direita%2C-com-fundo-transparente.-MAHT9C6nemw.png" alt="">
-                <img src="https://marketplace.canva.com/6nemw/MAHT9C6nemw/1/tl/canva-le%C3%A3o-macho-em-p%C3%A9%2C-olhando-para-a-direita%2C-com-fundo-transparente.-MAHT9C6nemw.png" alt="">
-                <img src="https://marketplace.canva.com/6nemw/MAHT9C6nemw/1/tl/canva-le%C3%A3o-macho-em-p%C3%A9%2C-olhando-para-a-direita%2C-com-fundo-transparente.-MAHT9C6nemw.png" alt="">
-
-            </div>
-
-        </section>
-
-        <section id="secao2'">
-
-            <div class="div1_Seção2">
-                <h4>Mais de 1 milhão</h4>
-                <p> de espécie de animais já foram descritas pela ciência.</p>
-            </div>
-
-            <div class="div2_Seção2">
-                <h4>Três dietas</h4>
-                <p> Carnívoros, herbívoros e onívoros se alimentam de formas diferentes.</p>
-            </div>
-
-            <div class="div3_Seção2">
-                <h4>Cada animal tem seu lugar</h4>
-                <p> Savanas, florestas, montanhas e rios: o habitat define como cada espécie vive.</p>
+            <div class="bento bento-alto hero-fotos">
+                <figure>
+                    <img src="imagens/leao.jpg" alt="Leão macho olhando para a direita" width="600" height="400">
+                    <figcaption>Leão</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagens/elefante.jpg" alt="Elefante caminhando na savana" width="600" height="400">
+                    <figcaption>Elefante</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagens/urso-pardo.jpg" alt="Urso-pardo em uma floresta" width="600" height="400">
+                    <figcaption>Urso-pardo</figcaption>
+                </figure>
             </div>
 
         </section>
 
+        <!-- ===================== CATEGORIAS ===================== -->
+        <section class="secao-categorias" aria-labelledby="titulo-categorias">
+            <h2 id="titulo-categorias">Três dietas, três mundos</h2>
 
-        <section id="Início_Seção3">
+            <div class="bento-grade">
 
-            <div class="div1_Seção3">
-                <h4>Sobre o projeto</h4>
-                <p> O FaunaGrid é um trabalho acadêmico de desenvolvimento web feito com HTML5 e CSS3. O tema é o Bento Grid Design: organizar o conteúdo em cartões de tamanhos diferentes, como as divisões de uma marmita japonesa (bento).</p>
+                <article class="bento bento-grande cartao categoria-carnivoros">
+                    <figure>
+                        <img src="imagens/categoria-carnivoros.jpg" alt="Felino caçando na natureza" width="600" height="400" loading="lazy">
+                    </figure>
+                    <h3>Carnívoros</h3>
+                    <p>Animais que se alimentam principalmente de carne.</p>
+                    <p class="exemplos">Leão, Tigre, Onça-pintada, Lobo-cinzento, Tubarão-branco, Harpia</p>
+                    <a class="botao" href="carnivoros.html">Ver carnívoros</a>
+                </article>
+
+                <article class="bento cartao categoria-herbivoros">
+                    <figure>
+                        <img src="imagens/categoria-herbivoros.jpg" alt="Herbívoros pastando na savana" width="600" height="400" loading="lazy">
+                    </figure>
+                    <h3>Herbívoros</h3>
+                    <p>Animais que se alimentam de plantas.</p>
+                    <p class="exemplos">Elefante, Girafa, Zebra, Capivara, Panda-gigante, Canguru-vermelho</p>
+                    <a class="botao" href="herbivoros.html">Ver herbívoros</a>
+                </article>
+
+                <article class="bento bento-largo cartao categoria-onivoros">
+                    <figure>
+                        <img src="imagens/categoria-onivoros.jpg" alt="Animal onívoro se alimentando de frutas" width="600" height="400" loading="lazy">
+                    </figure>
+                    <h3>Onívoros</h3>
+                    <p>Animais que comem plantas e carne.</p>
+                    <p class="exemplos">Urso-pardo, Porco, Macaco-prego, Chimpanzé, Lobo-guará, Avestruz</p>
+                    <a class="botao" href="onivoros.html">Ver onívoros</a>
+                </article>
+
             </div>
-
         </section>
+
+        <!-- ===================== NÚMEROS ===================== -->
+        <section class="secao-numeros" aria-labelledby="titulo-numeros">
+            <h2 id="titulo-numeros">O mundo animal em números</h2>
+
+            <div class="bento-grade">
+
+                <div class="bento bento-largo cartao">
+                    <h3 class="numero">Mais de 1 milhão</h3>
+                    <p>de espécies de animais já foram descritas pela ciência.</p>
+                </div>
+
+                <div class="bento cartao">
+                    <h3 class="numero">Três dietas</h3>
+                    <p>Carnívoros, herbívoros e onívoros se alimentam de formas diferentes.</p>
+                </div>
+
+                <div class="bento bento-alto cartao">
+                    <h3 class="numero">Cada animal tem seu lugar</h3>
+                    <p>Savanas, florestas, montanhas, rios e oceanos: o habitat define como cada espécie vive.</p>
+                </div>
+
+                <div class="bento cartao">
+                    <h3 class="numero">18 animais</h3>
+                    <p>Seis de cada dieta, cada um com seu cartão de informações.</p>
+                </div>
+
+                <div class="bento cartao">
+                    <h3 class="numero">5 continentes</h3>
+                    <p>África, Ásia, América, Europa e Oceania aparecem nas fichas dos animais.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===================== PRÉVIA DOS 18 ANIMAIS ===================== -->
+        <section class="secao-animais" aria-labelledby="titulo-animais">
+            <h2 id="titulo-animais">Conheça os 18 animais</h2>
+
+            <div class="bento-grade">
+
+                <div class="bento cartao">
+                    <h3>Carnívoros</h3>
+                    <ul class="lista-animais">
+                        <li><a href="carnivoros.html#leao">Leão</a></li>
+                        <li><a href="carnivoros.html#tigre">Tigre</a></li>
+                        <li><a href="carnivoros.html#onca-pintada">Onça-pintada</a></li>
+                        <li><a href="carnivoros.html#lobo-cinzento">Lobo-cinzento</a></li>
+                        <li><a href="carnivoros.html#tubarao-branco">Tubarão-branco</a></li>
+                        <li><a href="carnivoros.html#harpia">Harpia</a></li>
+                    </ul>
+                </div>
+
+                <div class="bento cartao">
+                    <h3>Herbívoros</h3>
+                    <ul class="lista-animais">
+                        <li><a href="herbivoros.html#elefante">Elefante</a></li>
+                        <li><a href="herbivoros.html#girafa">Girafa</a></li>
+                        <li><a href="herbivoros.html#zebra">Zebra</a></li>
+                        <li><a href="herbivoros.html#capivara">Capivara</a></li>
+                        <li><a href="herbivoros.html#panda-gigante">Panda-gigante</a></li>
+                        <li><a href="herbivoros.html#canguru-vermelho">Canguru-vermelho</a></li>
+                    </ul>
+                </div>
+
+                <div class="bento cartao">
+                    <h3>Onívoros</h3>
+                    <ul class="lista-animais">
+                        <li><a href="onivoros.html#urso-pardo">Urso-pardo</a></li>
+                        <li><a href="onivoros.html#porco">Porco</a></li>
+                        <li><a href="onivoros.html#macaco-prego">Macaco-prego</a></li>
+                        <li><a href="onivoros.html#chimpanze">Chimpanzé</a></li>
+                        <li><a href="onivoros.html#lobo-guara">Lobo-guará</a></li>
+                        <li><a href="onivoros.html#avestruz">Avestruz</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===================== SOBRE O PROJETO ===================== -->
+        <section class="secao-projeto" aria-labelledby="titulo-projeto">
+            <div class="bento bento-grande cartao">
+                <h2 id="titulo-projeto">Sobre o projeto</h2>
+                <p>O FaunaGrid é um trabalho acadêmico de desenvolvimento web feito com HTML5 e CSS3. O tema é o Bento Grid Design: organizar o conteúdo em cartões de tamanhos diferentes, como as divisões de uma marmita japonesa (bento).</p>
+                <a class="botao" href="sobre.html">Saiba mais sobre nós</a>
+            </div>
+        </section>
+
     </main>
 
-    <footer></footer>
+    <!-- ===================== RODAPÉ ===================== -->
+    <footer class="rodape">
+        <div class="rodape-bloco">
+            <p class="rodape-logo">FaunaGrid</p>
+            <p>Projeto acadêmico da disciplina de Programação Web, 2º semestre de 2026.</p>
+        </div>
+
+        <nav class="rodape-bloco" aria-label="Links do rodapé">
+            <h2>Navegação</h2>
+            <ul>
+                <li><a href="inicio.html">Início</a></li>
+                <li><a href="explorarAnimais.html">Explorar animais</a></li>
+                <li><a href="glossario.html">Glossário</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="rodape-bloco">
+            <h2>Créditos das imagens</h2>
+            <p>Preencher com o autor e a fonte de cada imagem utilizada.</p>
+        </div>
+    </footer>
+
 </body>
-
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-body{
-    margin: 10px 350px;
-    background-color: rgb(34, 41, 34);
-}
-
-header{
-    display: flex;
-    justify-content: space-between  ;
-    width: 100%;
-    color: aliceblue;
-}
-ul{
-    display: flex;
-    gap: 20px;
-    list-style: none;
-
-}
-
-ul button{
-
-    border-radius: 10px;
-    background-color: rgb(48, 71, 45);;
-    color: inherit;
-    text-decoration: none;
-    padding: 10px;
-}
-
-ul button a {
-    color: aliceblue;
-    text-decoration: none;
-}
-  
-
-
-
-.secao1{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    
-        
-}
-
-
-
-.conhecaVidaAnimal{
-    background-color: rgb(48, 71, 45);
-    padding: 20px;
-    margin-right: 10px;
-    font-size: x-large;
-    border-radius: 20px;
-    color: aliceblue;
-}
-
-.fotos{
-    background-color: rgb(48, 71, 45);
-    align-items: center ;
-    padding-left: 30px ;
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    border-radius: 20px;
-
-
-}
-
-.fotos img{
-    width: 170px;
-    align-items: center;
-    
-}
-

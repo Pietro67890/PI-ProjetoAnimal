@@ -1,70 +1,182 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça o FaunaGrid, projeto acadêmico de Programação Web: nossa missão, o Bento Grid Design, as tecnologias usadas, as fontes e a equipe.">
+    <title>Sobre nós | FaunaGrid</title>
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
     <link rel="stylesheet" href="style.css">
-    <title>Sobre Nós</title>
 </head>
+
 <body>
 
-    <header>
-        <h1>FaunaGrid</h1>
-        <nav id="menuPrincipal">
-            <button><a href="inicio.html">Início</a></button>
-            <button><a href="explorarAnimais.html">Explorar animais.</a></button>
+    <!-- Link de acessibilidade -->
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- ===================== CABEÇALHO ===================== -->
+    <header class="cabecalho">
+        <a class="logo" href="inicio.html">FaunaGrid</a>
+        <nav class="menu-principal" aria-label="Menu principal">
+            <ul>
+                <li><a href="inicio.html">Início</a></li>
+                <li><a href="explorarAnimais.html">Explorar animais</a></li>
+                <li><a href="glossario.html">Glossário</a></li>
+                <li><a href="sobre.html" aria-current="page">Sobre nós</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
         </nav>
     </header>
 
-    <main>
+    <main id="conteudo">
 
-        <section id="Sobre_Seção1">
-            <div class="div1_SobreSeção1">
-                <p>Quem somos</p>
-                <h1>Sobre nós</h1>
+        <!-- ===================== INTRODUÇÃO ===================== -->
+        <section class="secao-introducao" aria-labelledby="titulo-principal">
+            <div class="bento bento-grande cartao">
+                <p class="chamada">Quem somos</p>
+                <h1 id="titulo-principal">Sobre nós</h1>
                 <p>O FaunaGrid é um site informativo sobre animais, criado para apresentar a vida animal de forma simples, visual e organizada.</p>
             </div>
         </section>
 
-        <section id="Sobre_Seção2">
+        <!-- ===================== MISSÃO E CONTEÚDO ===================== -->
+        <section class="secao-categorias" aria-labelledby="titulo-missao">
+            <h2 id="titulo-missao">Nossa proposta</h2>
 
-            <div class="div1_SobreSeção2">
-                <h4>Nossa missão</h4>
-                <p>Aproximar as pessoas da vida animal, mostrando de forma clara onde cada espécie vive, o que come e quais são suas principais curiosidades.</p>
+            <div class="bento-grade">
+
+                <div class="bento cartao">
+                    <h3>Nossa missão</h3>
+                    <p>Aproximar as pessoas da vida animal, mostrando de forma clara onde cada espécie vive, o que come e quais são suas principais curiosidades.</p>
+                </div>
+
+                <div class="bento cartao">
+                    <h3>O que você encontra aqui</h3>
+                    <p>Dezoito animais divididos em três categorias alimentares: carnívoros, herbívoros e onívoros. Cada animal tem um cartão com habitat, alimentação, expectativa de vida, tamanho e peso, estado de conservação, continente e curiosidade.</p>
+                </div>
+
+                <div class="bento cartao">
+                    <h3>Bento Grid Design</h3>
+                    <p>O conteúdo é organizado em cartões de tamanhos diferentes, como as divisões de uma marmita japonesa (bento), para facilitar a leitura e a navegação.</p>
+                </div>
+
             </div>
-
-            <div class="div2_SobreSeção2">
-                <h4>O que você encontra aqui</h4>
-                <p>Nove animais divididos em três categorias alimentares: carnívoros, herbívoros e onívoros. Cada animal tem um cartão com habitat, alimentação, expectativa de vida e curiosidade.</p>
-            </div>
-
-            <div class="div3_SobreSeção2">
-                <h4>Bento Grid Design</h4>
-                <p>O conteúdo é organizado em cartões de tamanhos diferentes, como as divisões de uma marmita japonesa (bento), para facilitar a leitura e a navegação.</p>
-            </div>
-
         </section>
 
-        <section id="Sobre_Seção3">
-            <div class="div1_SobreSeção3">
-                <h4>Sobre o projeto</h4>
+        <!-- ===================== SOBRE O PROJETO ===================== -->
+        <section class="secao-projeto" aria-labelledby="titulo-projeto">
+            <div class="bento bento-grande cartao">
+                <h2 id="titulo-projeto">Sobre o projeto</h2>
                 <p>O FaunaGrid é um trabalho acadêmico da disciplina de Programação Web (2º semestre), desenvolvido com HTML5 e CSS3.</p>
+                <a class="botao" href="https://github.com/Pietro67890/PI-ProjetoAnimal">Ver o código no GitHub</a>
             </div>
         </section>
 
-        <section id="Sobre_Seção4">
-            <div class="div1_SobreSeção4">
-                <h4>Equipe</h4>
+        <!-- ===================== TECNOLOGIAS ===================== -->
+        <section class="secao-tecnologias" aria-labelledby="titulo-tecnologias">
+            <h2 id="titulo-tecnologias">Tecnologias</h2>
+
+            <div class="bento cartao">
                 <ul>
-                    <li>Nome do integrante 1</li>
-                    <li>Nome do integrante 2</li>
-                    <li>Nome do integrante 3</li>
+                    <li><strong>HTML5:</strong> estrutura e conteúdo das páginas, com elementos semânticos.</li>
+                    <li><strong>CSS3:</strong> layout em Bento Grid, cores e responsividade.</li>
+                    <li><strong>Git e GitHub:</strong> controle de versões e trabalho em grupo.</li>
+                    <li><strong>Visual Studio Code:</strong> editor usado no desenvolvimento.</li>
                 </ul>
+            </div>
+        </section>
+
+        <!-- ===================== LINHA DO TEMPO ===================== -->
+        <section class="secao-linha-do-tempo" aria-labelledby="titulo-tempo">
+            <h2 id="titulo-tempo">Linha do tempo do projeto</h2>
+
+            <div class="bento cartao">
+                <ol class="linha-do-tempo">
+                    <li><strong>Escolha do tema:</strong> definimos o site sobre animais e o conceito de Bento Grid.</li>
+                    <li><strong>Pesquisa:</strong> reunimos as informações sobre os animais de cada categoria alimentar.</li>
+                    <li><strong>Estrutura em HTML:</strong> criamos as páginas e organizamos o conteúdo.</li>
+                    <li><strong>Estilização em CSS:</strong> montamos o visual e o layout em cartões.</li>
+                    <li><strong>Revisão e entrega:</strong> testamos os links, as páginas e entregamos o projeto.</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ===================== EQUIPE ===================== -->
+        <section class="secao-equipe" aria-labelledby="titulo-equipe">
+            <h2 id="titulo-equipe">Equipe</h2>
+
+            <div class="equipe">
+
+                <figure class="membro">
+                    <img src="imagens/integrante-1.jpg" alt="Foto do integrante 1" width="300" height="300" loading="lazy">
+                    <figcaption>
+                        <strong>Nome do integrante 1</strong><br>
+                        Função do integrante 1<br>
+                        <a href="https://github.com/">GitHub do integrante 1</a>
+                    </figcaption>
+                </figure>
+
+                <figure class="membro">
+                    <img src="imagens/integrante-2.jpg" alt="Foto do integrante 2" width="300" height="300" loading="lazy">
+                    <figcaption>
+                        <strong>Nome do integrante 2</strong><br>
+                        Função do integrante 2<br>
+                        <a href="https://github.com/">GitHub do integrante 2</a>
+                    </figcaption>
+                </figure>
+
+                <figure class="membro">
+                    <img src="imagens/integrante-3.jpg" alt="Foto do integrante 3" width="300" height="300" loading="lazy">
+                    <figcaption>
+                        <strong>Nome do integrante 3</strong><br>
+                        Função do integrante 3<br>
+                        <a href="https://github.com/">GitHub do integrante 3</a>
+                    </figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- ===================== FONTES ===================== -->
+        <section class="secao-fontes" aria-labelledby="titulo-fontes">
+            <h2 id="titulo-fontes">Fontes</h2>
+
+            <div class="bento cartao">
+                <p>As informações sobre os animais foram pesquisadas nas fontes abaixo:</p>
+                <ol>
+                    <li><a href="https://www.iucnredlist.org/">Lista Vermelha da IUCN</a>: estado de conservação das espécies.</li>
+                    <li><a href="https://animaldiversity.org/">Animal Diversity Web (Universidade de Michigan)</a>: características e hábitos dos animais.</li>
+                    <li><a href="https://www.icmbio.gov.br/">ICMBio</a>: espécies brasileiras.</li>
+                    <li><a href="https://www.wwf.org.br/">WWF-Brasil</a>: conservação e curiosidades.</li>
+                </ol>
             </div>
         </section>
 
     </main>
 
-    <footer></footer>
+    <!-- ===================== RODAPÉ ===================== -->
+    <footer class="rodape">
+        <div class="rodape-bloco">
+            <p class="rodape-logo">FaunaGrid</p>
+            <p>Projeto acadêmico da disciplina de Programação Web, 2º semestre de 2026.</p>
+        </div>
+
+        <nav class="rodape-bloco" aria-label="Links do rodapé">
+            <h2>Navegação</h2>
+            <ul>
+                <li><a href="inicio.html">Início</a></li>
+                <li><a href="explorarAnimais.html">Explorar animais</a></li>
+                <li><a href="glossario.html">Glossário</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="rodape-bloco">
+            <h2>Créditos das imagens</h2>
+            <p>Preencher com o autor e a fonte de cada imagem utilizada.</p>
+        </div>
+    </footer>
+
 </body>
 </html>

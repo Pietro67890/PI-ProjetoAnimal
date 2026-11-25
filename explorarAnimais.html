@@ -1,60 +1,128 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PáginaExplorarOsAnimais</title>
+    <meta name="description" content="Explore os 18 animais do FaunaGrid por categoria alimentar: carnívoros, herbívoros e onívoros.">
+    <title>Explorar animais | FaunaGrid</title>
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+    <!-- Link de acessibilidade -->
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
 
-          <header>
-        <nav id="menuPrincipal">
-            <button><a href="inicio.html"> Início </a></button>
-           <button><a href="sobre.html">Sobre nós</a></button>
+    <!-- ===================== CABEÇALHO ===================== -->
+    <header class="cabecalho">
+        <a class="logo" href="inicio.html">FaunaGrid</a>
+        <nav class="menu-principal" aria-label="Menu principal">
+            <ul>
+                <li><a href="inicio.html">Início</a></li>
+                <li><a href="explorarAnimais.html" aria-current="page">Explorar animais</a></li>
+                <li><a href="glossario.html">Glossário</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
         </nav>
     </header>
-    <main>
 
-        <section id="esplorarAnimais_Seção1">
+    <main id="conteudo">
 
-            <div class="div1_Seção1">
-                <h1>Explorar animais</h1>
+        <!-- ===================== INTRODUÇÃO ===================== -->
+        <section class="secao-introducao" aria-labelledby="titulo-principal">
+            <div class="bento bento-grande cartao">
+                <h1 id="titulo-principal">Explorar animais</h1>
                 <p>Escolha uma categoria alimentar para conhecer os animais.</p>
             </div>
+        </section>
 
-            <div class="div_Cards">
+        <!-- ===================== CATEGORIAS ===================== -->
+        <section class="secao-categorias" aria-labelledby="titulo-categorias">
+            <h2 id="titulo-categorias">Escolha uma categoria</h2>
 
-                <div class="card">
-                    <img src="" alt=""> <!-- Colocar imagem-->
-                    <h2>Carnívoros</h2>
-                    <p>Animais que se alimentam principalmente de carne </p>
-                    <p class="ExemplosDeAnimais"> Leão, Tigre, Onça-pintada</p>
-                    <a href="carnivoros.html"> <button> Carnívoros </button></a>
-                </div>
+            <div class="bento-grade">
 
-                <div class="card">
-                    <img src="" alt=""> <!-- Colocar imagem-->
-                    <h2>Herbívoros</h2>
-                    <p>Animais que se alimentam de plantas </p>
-                    <p class="ExemplosDeAnimais"> Elefante, Girafa, Zebra</p>
-                    <a href="herbivoros.html"> <button> Herbívoros </button></a>
-                </div>
+                <article class="bento cartao categoria-carnivoros">
+                    <figure>
+                        <img src="imagens/categoria-carnivoros.jpg" alt="Felino caçando na natureza" width="600" height="400" loading="lazy">
+                    </figure>
+                    <h3>Carnívoros</h3>
+                    <p>Animais que se alimentam principalmente de carne.</p>
+                    <ul class="exemplos">
+                        <li>Leão</li>
+                        <li>Tigre</li>
+                        <li>Onça-pintada</li>
+                        <li>Lobo-cinzento</li>
+                        <li>Tubarão-branco</li>
+                        <li>Harpia</li>
+                    </ul>
+                    <a class="botao" href="carnivoros.html">Ver carnívoros</a>
+                </article>
 
-                <div class="card">
-                    <img src="" alt=""> <!-- Colocar imagem-->
-                    <h2>Onívoros</h2>
-                    <p>Animais que comem plantas e carne </p>
-                    <p class="ExemplosDeAnimais"> Urso-pardo, Porco, Macaco-prego</p>
-                    <a href="onivoros.html"> <button> Onívoros </button></a>
-                </div>
+                <article class="bento cartao categoria-herbivoros">
+                    <figure>
+                        <img src="imagens/categoria-herbivoros.jpg" alt="Herbívoros pastando na savana" width="600" height="400" loading="lazy">
+                    </figure>
+                    <h3>Herbívoros</h3>
+                    <p>Animais que se alimentam de plantas.</p>
+                    <ul class="exemplos">
+                        <li>Elefante</li>
+                        <li>Girafa</li>
+                        <li>Zebra</li>
+                        <li>Capivara</li>
+                        <li>Panda-gigante</li>
+                        <li>Canguru-vermelho</li>
+                    </ul>
+                    <a class="botao" href="herbivoros.html">Ver herbívoros</a>
+                </article>
+
+                <article class="bento cartao categoria-onivoros">
+                    <figure>
+                        <img src="imagens/categoria-onivoros.jpg" alt="Animal onívoro se alimentando de frutas" width="600" height="400" loading="lazy">
+                    </figure>
+                    <h3>Onívoros</h3>
+                    <p>Animais que comem plantas e carne.</p>
+                    <ul class="exemplos">
+                        <li>Urso-pardo</li>
+                        <li>Porco</li>
+                        <li>Macaco-prego</li>
+                        <li>Chimpanzé</li>
+                        <li>Lobo-guará</li>
+                        <li>Avestruz</li>
+                    </ul>
+                    <a class="botao" href="onivoros.html">Ver onívoros</a>
+                </article>
 
             </div>
-
         </section>
 
     </main>
+
+    <!-- ===================== RODAPÉ ===================== -->
+    <footer class="rodape">
+        <div class="rodape-bloco">
+            <p class="rodape-logo">FaunaGrid</p>
+            <p>Projeto acadêmico da disciplina de Programação Web, 2º semestre de 2026.</p>
+        </div>
+
+        <nav class="rodape-bloco" aria-label="Links do rodapé">
+            <h2>Navegação</h2>
+            <ul>
+                <li><a href="inicio.html">Início</a></li>
+                <li><a href="explorarAnimais.html">Explorar animais</a></li>
+                <li><a href="glossario.html">Glossário</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="rodape-bloco">
+            <h2>Créditos das imagens</h2>
+            <p>Preencher com o autor e a fonte de cada imagem utilizada.</p>
+        </div>
+    </footer>
 
 </body>
 </html>

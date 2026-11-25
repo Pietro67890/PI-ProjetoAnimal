@@ -1,164 +1,357 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Herbívoros.</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça 6 animais herbívoros: elefante, girafa, zebra, capivara, panda-gigante e canguru-vermelho. Veja habitat, alimentação, expectativa de vida e curiosidades.">
+    <title>Herbívoros | FaunaGrid</title>
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<!-- ===================== CABEÇALHO ===================== -->
-  <header class="cabecalho">
-    <a href="explorarAnimais.html"><button>Explorar Animais</button></a>
-  </header>
+    <!-- Link de acessibilidade -->
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
 
-  <main>
-  
-     <div>
-    <h1>Herbívoro</h1>
-    <p>Animais que se alimentam principalmente de plantas.</p>
-  </div>
+    <!-- ===================== CABEÇALHO ===================== -->
+    <header class="cabecalho">
+        <a class="logo" href="inicio.html">FaunaGrid</a>
+        <nav class="menu-principal" aria-label="Menu principal">
+            <ul>
+                <li><a href="inicio.html">Início</a></li>
+                <li><a href="explorarAnimais.html">Explorar animais</a></li>
+                <li><a href="glossario.html">Glossário</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <!-- ===================== ANIMAL 1: ELEFANTE ===================== -->
-    <section class="animal">
+    <main id="conteudo">
 
-      <!-- Espaço da foto: a imagem será adicionada manualmente depois -->
-      <div class="foto">
-        <!-- <img src="" alt="Elefante"> -->
-        <small>Foto: Elefante</small>
-      </div>
+        <!-- ===================== INTRODUÇÃO ===================== -->
+        <section class="secao-introducao" aria-labelledby="titulo-principal">
+            <div class="bento bento-grande cartao">
+                <h1 id="titulo-principal">Herbívoros</h1>
+                <p>Animais que se alimentam principalmente de plantas.</p>
+                <p>O estado de conservação de cada animal segue a Lista Vermelha da IUCN.</p>
+            </div>
+        </section>
 
-      <!-- Informações do animal -->
-      <div class="info">
+        <!-- ===================== ÍNDICE ===================== -->
+        <nav class="indice" aria-label="Animais desta página">
+            <ul>
+                <li><a href="#elefante">Elefante</a></li>
+                <li><a href="#girafa">Girafa</a></li>
+                <li><a href="#zebra">Zebra</a></li>
+                <li><a href="#capivara">Capivara</a></li>
+                <li><a href="#panda-gigante">Panda-gigante</a></li>
+                <li><a href="#canguru-vermelho">Canguru-vermelho</a></li>
+            </ul>
+        </nav>
 
-        <!-- Caixa de título: nome, nome científico e frase de destaque -->
-        <div class="titulo">
-          <h2>Elefante</h2>
-          <p class="cientifico">Nome científico: <em>Loxodonta africana</em></p>
-          <p class="destaque">O maior animal terrestre, com uma tromba cheia de habilidades.</p>
+        <!-- ===================== ANIMAL 1: ELEFANTE ===================== -->
+        <article class="animal" id="elefante">
+
+            <figure class="animal-foto">
+                <img src="imagens/elefante.jpg" alt="Elefante africano com presas caminhando na savana" width="600" height="400" loading="lazy">
+                <figcaption>Elefante</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Elefante</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Loxodonta africana</i></p>
+                <span class="selo">Herbívoro</span>
+                <p class="destaque">O maior animal terrestre, com uma tromba cheia de habilidades.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Savanas e florestas da África. Vive em manadas.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Come capim, folhas, cascas e frutos. Consome até 150 kg de plantas por dia.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>Cerca de 60 a 70 anos.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Os machos pesam de 4.000 a 6.000 kg e medem de 3 a 4 m de altura nos ombros. As fêmeas são menores.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Em perigo (IUCN), no caso do elefante-africano-da-savana.</dd>
+
+                    <dt>Continente</dt>
+                    <dd>África.</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>A manada é liderada pela fêmea mais velha, a matriarca.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>Os elefantes se comunicam também por sons muito graves, que viajam longas distâncias e podem ser sentidos por outros elefantes bem longe.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== ANIMAL 2: GIRAFA ===================== -->
+        <article class="animal" id="girafa">
+
+            <figure class="animal-foto">
+                <img src="imagens/girafa.jpg" alt="Girafa de pescoço longo comendo folhas de uma acácia" width="600" height="400" loading="lazy">
+                <figcaption>Girafa</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Girafa</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Giraffa camelopardalis</i></p>
+                <span class="selo">Herbívoro</span>
+                <p class="destaque">O animal mais alto do mundo, de pescoço longo.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Savanas abertas da África, com acácias e poucas árvores.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Come folhas, principalmente de acácia, e alcança galhos altos com a língua de até 50 cm.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>De 20 a 25 anos na natureza.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Mede de cerca de 4,3 a 5,7 m de altura e pesa de cerca de 800 a 1.900 kg, sendo os machos maiores.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Vulnerável (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>África.</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>O pescoço tem só 7 vértebras, o mesmo número dos humanos.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>A girafa dorme muito pouco: em geral apenas algumas horas por dia, em cochilos curtos.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== ANIMAL 3: ZEBRA ===================== -->
+        <article class="animal" id="zebra">
+
+            <figure class="animal-foto">
+                <img src="imagens/zebra.jpg" alt="Zebra de listras pretas e brancas em uma pradaria" width="600" height="400" loading="lazy">
+                <figcaption>Zebra</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Zebra</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Equus quagga</i></p>
+                <span class="selo">Herbívoro</span>
+                <p class="destaque">Parente dos cavalos, famosa por suas listras em preto e branco.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Savanas e pradarias do leste e do sul da África.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Come principalmente capim e, às vezes, folhas e cascas.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>De 20 a 25 anos na natureza.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Mede de cerca de 1,1 a 1,45 m de altura nos ombros e pesa de cerca de 175 a 385 kg.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Quase ameaçada (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>África.</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>Cada zebra tem um padrão de listras próprio.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>Estudos indicam que as listras podem ajudar a afastar moscas que picam, que se confundem ao tentar pousar no animal.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== ANIMAL 4: CAPIVARA ===================== -->
+        <article class="animal" id="capivara">
+
+            <figure class="animal-foto">
+                <img src="imagens/capivara.jpg" alt="Capivara descansando na margem de um rio" width="600" height="400" loading="lazy">
+                <figcaption>Capivara</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Capivara</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Hydrochoerus hydrochaeris</i></p>
+                <span class="selo">Herbívoro</span>
+                <p class="destaque">O maior roedor do mundo, ótima nadadora e muito sociável.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Margens de rios, lagos e pântanos da América do Sul, sempre perto da água.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Come capim e plantas aquáticas. Também aproveita cascas e frutos.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>Pode viver de 8 a 10 anos, mas na natureza costuma viver menos por causa dos predadores.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Mede de cerca de 1 a 1,3 m de comprimento e pesa de cerca de 35 a 65 kg.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Pouco preocupante (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>América do Sul.</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>Vive em grupos e é um animal muito tranquilo, que convive bem até com outras espécies.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>Os olhos, as orelhas e as narinas ficam no alto da cabeça, por isso a capivara consegue ficar na água com apenas essa parte para fora.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== ANIMAL 5: PANDA-GIGANTE ===================== -->
+        <article class="animal" id="panda-gigante">
+
+            <figure class="animal-foto">
+                <img src="imagens/panda-gigante.jpg" alt="Panda-gigante comendo bambu" width="600" height="400" loading="lazy">
+                <figcaption>Panda-gigante</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Panda-gigante</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Ailuropoda melanoleuca</i></p>
+                <span class="selo">Herbívoro</span>
+                <p class="destaque">Símbolo da conservação, passa o dia comendo bambu.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Florestas de bambu nas montanhas do centro da China.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Come quase só bambu, cerca de 12 a 38 kg por dia.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>De 14 a 20 anos na natureza e até cerca de 30 anos em cativeiro.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Mede de cerca de 1,2 a 1,9 m de comprimento e pesa de cerca de 70 a 125 kg.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Vulnerável (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>Ásia.</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>Tem um "falso polegar", um osso do pulso mais longo que ajuda a segurar o bambu.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>Apesar da dieta de plantas, o panda pertence à ordem dos carnívoros e tem o sistema digestivo parecido com o deles.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== ANIMAL 6: CANGURU-VERMELHO ===================== -->
+        <article class="animal" id="canguru-vermelho">
+
+            <figure class="animal-foto">
+                <img src="imagens/canguru-vermelho.jpg" alt="Canguru-vermelho em pé em uma área de terra seca" width="600" height="400" loading="lazy">
+                <figcaption>Canguru-vermelho</figcaption>
+            </figure>
+
+            <div class="animal-info">
+                <h2>Canguru-vermelho</h2>
+                <p class="cientifico">Nome científico: <i lang="la">Osphranter rufus</i></p>
+                <span class="selo">Herbívoro</span>
+                <p class="destaque">O maior marsupial do mundo, que se move aos saltos.</p>
+
+                <dl class="ficha">
+                    <dt>Habitat</dt>
+                    <dd>Desertos, pradarias e áreas secas do interior da Austrália.</dd>
+
+                    <dt>Alimentação</dt>
+                    <dd>Come capim e arbustos e aguenta longos períodos com pouca água.</dd>
+
+                    <dt>Expectativa de vida</dt>
+                    <dd>De cerca de 12 a 18 anos na natureza.</dd>
+
+                    <dt>Tamanho e peso</dt>
+                    <dd>Os machos chegam a cerca de 1,5 m de altura em pé e a cerca de 90 kg. As fêmeas são bem menores.</dd>
+
+                    <dt>Estado de conservação</dt>
+                    <dd>Pouco preocupante (IUCN).</dd>
+
+                    <dt>Continente</dt>
+                    <dd>Oceania (Austrália).</dd>
+
+                    <dt>Curiosidade</dt>
+                    <dd>Pode passar de 50 km/h aos saltos.</dd>
+                </dl>
+
+                <details class="saiba-mais">
+                    <summary>Saiba mais</summary>
+                    <p>O filhote nasce com apenas cerca de 2 cm e termina de crescer dentro da bolsa da mãe.</p>
+                </details>
+            </div>
+
+        </article>
+
+        <!-- ===================== PRÓXIMA CATEGORIA ===================== -->
+        <nav class="proxima-categoria" aria-label="Navegação entre categorias">
+            <a href="explorarAnimais.html">Voltar para Explorar animais</a>
+            <a class="botao" href="onivoros.html">Próxima categoria: Onívoros</a>
+        </nav>
+
+    </main>
+
+    <!-- ===================== RODAPÉ ===================== -->
+    <footer class="rodape">
+        <div class="rodape-bloco">
+            <p class="rodape-logo">FaunaGrid</p>
+            <p>Projeto acadêmico da disciplina de Programação Web, 2º semestre de 2026.</p>
         </div>
 
-        <!-- Card: Habitat -->
-        <div class="card">
-          <h3>Habitat</h3>
-          <p>Savanas e florestas da África. Vive em manadas.</p>
+        <nav class="rodape-bloco" aria-label="Links do rodapé">
+            <h2>Navegação</h2>
+            <ul>
+                <li><a href="inicio.html">Início</a></li>
+                <li><a href="explorarAnimais.html">Explorar animais</a></li>
+                <li><a href="glossario.html">Glossário</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="rodape-bloco">
+            <h2>Créditos das imagens</h2>
+            <p>Preencher com o autor e a fonte de cada imagem utilizada.</p>
         </div>
-
-        <!-- Card: Alimentação -->
-        <div class="card claro">
-          <h3>Alimentação</h3>
-          <p>Come capim, folhas, cascas e frutos. Consome até 150 kg de plantas por dia.</p>
-        </div>
-
-        <!-- Card: Expectativa de vida -->
-        <div class="card">
-          <h3>Expectativa de vida</h3>
-          <p>Cerca de 60 a 70 anos.</p>
-        </div>
-
-        <!-- Card: Curiosidade -->
-        <div class="card claro">
-          <h3>Curiosidade</h3>
-          <p>A manada é liderada pela fêmea mais velha, a matriarca.</p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ===================== ANIMAL 2: GIRAFA ===================== -->
-    <section class="animal">
-
-      <!-- Espaço da foto: a imagem será adicionada manualmente depois -->
-      <div class="foto">
-        <!-- <img src="" alt="Girafa"> -->
-        <small>Foto: Girafa</small>
-      </div>
-
-      <!-- Informações do animal -->
-      <div class="info">
-
-        <!-- Caixa de título: nome, nome científico e frase de destaque -->
-        <div class="titulo">
-          <h2>Girafa</h2>
-          <p class="cientifico">Nome científico: <em>Giraffa camelopardalis</em></p>
-          <p class="destaque">O animal mais alto do mundo, de pescoço longo.</p>
-        </div>
-
-        <!-- Card: Habitat -->
-        <div class="card">
-          <h3>Habitat</h3>
-          <p>Savanas abertas da África, com acácias e poucas árvores.</p>
-        </div>
-
-        <!-- Card: Alimentação -->
-        <div class="card claro">
-          <h3>Alimentação</h3>
-          <p>Come folhas, principalmente de acácia, e alcança galhos altos com a língua de até 50 cm.</p>
-        </div>
-
-        <!-- Card: Expectativa de vida -->
-        <div class="card">
-          <h3>Expectativa de vida</h3>
-          <p>De 20 a 25 anos na natureza.</p>
-        </div>
-
-        <!-- Card: Curiosidade -->
-        <div class="card claro">
-          <h3>Curiosidade</h3>
-          <p>O pescoço tem só 7 vértebras, o mesmo número dos humanos.</p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ===================== ANIMAL 3: ZEBRA ===================== -->
-    <section class="animal">
-
-      <!-- Espaço da foto: a imagem será adicionada manualmente depois -->
-      <div class="foto">
-        <!-- <img src="" alt="Zebra"> -->
-        <small>Foto: Zebra</small>
-      </div>
-
-      <!-- Informações do animal -->
-      <div class="info">
-
-        <!-- Caixa de título: nome, nome científico e frase de destaque -->
-        <div class="titulo">
-          <h2>Zebra</h2>
-          <p class="cientifico">Nome científico: <em>Equus quagga</em></p>
-          <p class="destaque">Parente dos cavalos, famosa por suas listras em preto e branco.</p>
-        </div>
-
-        <!-- Card: Habitat -->
-        <div class="card">
-          <h3>Habitat</h3>
-          <p>Savanas e pradarias do leste e do sul da África.</p>
-        </div>
-
-        <!-- Card: Alimentação -->
-        <div class="card claro">
-          <h3>Alimentação</h3>
-          <p>Come principalmente capim e, às vezes, folhas e cascas.</p>
-        </div>
-
-        <!-- Card: Expectativa de vida -->
-        <div class="card">
-          <h3>Expectativa de vida</h3>
-          <p>De 20 a 25 anos na natureza.</p>
-        </div>
-
-        <!-- Card: Curiosidade -->
-        <div class="card claro">
-          <h3>Curiosidade</h3>
-          <p>Cada zebra tem um padrão de listras próprio.</p>
-        </div>
-
-      </div>
-    </section>
-
-  </main>
+    </footer>
 
 </body>
 </html>
