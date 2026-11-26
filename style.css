@@ -243,11 +243,6 @@ ul.exemplos {
     padding-left: 20px;
 }
 
-.lista-animais {
-    margin: 0;
-    padding-left: 20px;
-}
-
 .numero {
     margin-top: 0;
     font-size: 1.5rem;
@@ -272,35 +267,8 @@ ul.exemplos {
     font-weight: bold;
 }
 
-.rodape h2 {
-    margin-top: 0;
-    font-size: 1.1rem;
-}
-
-.rodape ul {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
 
 /* ---------- Páginas de categoria (carnívoros, herbívoros, onívoros) ---------- */
-.indice ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    padding: 0;
-    list-style: none;
-}
-
-.indice a {
-    display: block;
-    padding: 6px 14px;
-    border-radius: 20px;
-    background-color: var(--cartao);
-    text-decoration: none;
-}
-
 .animal {
     display: grid;
     grid-template-columns: 1fr;
@@ -309,6 +277,10 @@ ul.exemplos {
     padding: 20px;
     border-radius: 20px;
     background-color: var(--cartao);
+}
+
+.animal-foto {
+    cursor: pointer;
 }
 
 .animal-foto img {
@@ -333,23 +305,8 @@ ul.exemplos {
     font-size: 1.1rem;
 }
 
-.ficha dt {
-    margin-top: 10px;
-    font-weight: bold;
-    color: var(--destaque-claro);
-}
-
-.ficha dd {
-    margin: 0;
-}
-
-.saiba-mais {
-    margin-top: 15px;
-}
-
-.saiba-mais summary {
-    cursor: pointer;
-    font-weight: bold;
+.descricao {
+    margin: 15px 0 0;
 }
 
 .proxima-categoria {
@@ -498,22 +455,9 @@ ul.exemplos {
         grid-column: span 2;
     }
 
-    /* Prévia dos animais: 1 cartão largo + 2 estreitos */
-    .secao-animais .bento:first-child {
-        grid-column: span 2;
-    }
-
-    .secao-animais .bento:first-child .lista-animais {
-        columns: 2;
-    }
-
-    /* Rodapé e equipe */
-    .rodape {
-        grid-template-columns: 2fr 1fr 2fr;
-    }
-
+    /* Equipe: 4 integrantes lado a lado */
     .equipe {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(4, 1fr);
     }
 
     /* Páginas de categoria: os animais viram cartões de tamanhos diferentes
@@ -546,4 +490,24 @@ ul.exemplos {
         grid-column: 1 / -1;
         justify-self: start;
     }
+}
+
+
+/* ==========================================================
+   EFEITOS DO JAVASCRIPT (classes ligadas e desligadas pelo script.js)
+   ========================================================== */
+
+.botao,
+.menu-principal a {
+    transition: transform 0.15s, background-color 0.15s;
+}
+
+/* Mouse em cima do botão: sobe um pouquinho e cresce */
+.efeito-hover {
+    transform: translateY(-3px) scale(1.05);
+}
+
+/* Botão do mouse apertado: o botão "afunda" */
+.efeito-clique {
+    transform: scale(0.95);
 }
