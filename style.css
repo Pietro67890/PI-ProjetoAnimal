@@ -305,7 +305,7 @@ ul.exemplos {
 }
 
 .membro {
-    padding: 20px;
+    padding: 5px;
     border-radius: 20px;
     background-color: var(--cartao);
     text-align: center;
