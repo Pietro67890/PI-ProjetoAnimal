@@ -20,7 +20,101 @@ document.addEventListener('DOMContentLoaded', function () {
         botao.addEventListener('mouseenter', function () {
             botao.classList.add('efeito-hover');
         });
+const formulario = document.querySelector('#formulario-sugestao');
+const mensagem = document.querySelector('#mensagem-sucesso');
 
+if (formulario && mensagem) {
+
+    formulario.addEventListener('submit', function(evento) {
+
+        evento.preventDefault();
+
+        mensagem.hidden = false;
+
+        formulario.reset();
+
+        mensagem.scrollIntoView({
+            behavior: 'smooth',
+            block: 'center'
+        });
+
+    });
+
+}
+
+
+const botoes = document.querySelectorAll('.botao, .menu-principal a');
+
+botoes.forEach(function(botao) {
+
+    botao.addEventListener('mouseenter', function() {
+        botao.classList.add('efeito-hover');
+    });
+
+    botao.addEventListener('mouseleave', function() {
+        botao.classList.remove('efeito-hover');
+        botao.classList.remove('efeito-clique');
+    });
+
+    botao.addEventListener('mousedown', function() {
+        botao.classList.add('efeito-clique');
+    });
+
+    botao.addEventListener('mouseup', function() {
+        botao.classList.remove('efeito-clique');
+    });
+
+});
+
+
+const figuras = document.querySelectorAll('.animal-foto');
+
+figuras.forEach(function(figura) {
+
+    const foto = figura.querySelector('img');
+
+    const listaFotos = foto.dataset.fotos;
+
+    if (!listaFotos) {
+        return;
+    }
+
+    const fotos = listaFotos.split(',');
+
+    if (fotos.length < 2) {
+        return;
+    }
+
+    let posicao = 0;
+    let tempo = null;
+
+    function trocarFoto() {
+        posicao = (posicao + 1) % fotos.length;
+        foto.src = fotos[posicao];
+    }
+
+    figura.addEventListener('mouseenter', function() {
+        tempo = setInterval(trocarFoto, 1500);
+    });
+
+    figura.addEventListener('mouseleave', function() {
+        clearInterval(tempo);
+        posicao = 0;
+        foto.src = fotos[0];
+    });
+
+    figura.addEventListener('click', function() {
+        trocarFoto();
+    });
+
+    foto.addEventListener('error', function() {
+        if (foto.getAttribute('src') !== fotos[0]) {
+            posicao = 0;
+            foto.src = fotos[0];
+        }
+    });
+
+});
         // Mouse saiu: desliga os efeitos
         botao.addEventListener('mouseleave', function () {
             botao.classList.remove('efeito-hover');

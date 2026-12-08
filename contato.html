@@ -1,22 +1,41 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Entre em contato com o FaunaGrid e sugira um animal para entrar no site.">
+
     <title>Contato | FaunaGrid</title>
+
     <link rel="icon" type="image/png" href="imagens/logo.png">
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        .mensagem-sucesso {
+            display: block;
+            margin-top: 20px;
+            padding: 16px;
+            border-radius: 12px;
+            background-color: rgb(126, 176, 110);
+            color: rgb(34, 41, 34);
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .mensagem-sucesso[hidden] {
+            display: none;
+        }
+    </style>
 </head>
 
 <body>
 
-    <!-- Link de acessibilidade -->
     <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
 
-    <!-- ===================== CABEÇALHO ===================== -->
     <header class="cabecalho">
         <a class="logo" href="inicio.html">FaunaGrid</a>
+
         <nav class="menu-principal" aria-label="Menu principal">
             <ul>
                 <li><a href="inicio.html">Início</a></li>
@@ -30,7 +49,6 @@
 
     <main id="conteudo">
 
-        <!-- ===================== INTRODUÇÃO ===================== -->
         <section class="secao-introducao" aria-labelledby="titulo-principal">
             <div class="bento bento-grande cartao">
                 <h1 id="titulo-principal">Contato</h1>
@@ -38,11 +56,11 @@
             </div>
         </section>
 
-        <!-- ===================== FORMULÁRIO ===================== -->
         <section class="secao-formulario" aria-labelledby="titulo-formulario">
+
             <h2 id="titulo-formulario">Sugira um animal</h2>
 
-            <form class="formulario" action="#" method="post">
+            <form id="formulario-sugestao" class="formulario" action="#" method="post">
 
                 <fieldset>
                     <legend>Seus dados</legend>
@@ -76,9 +94,13 @@
                 <button class="botao" type="submit">Enviar sugestão</button>
 
             </form>
+
+            <div id="mensagem-sucesso" class="mensagem-sucesso" role="status" aria-live="polite" hidden>
+                Sugestão enviada! Obrigado por contribuir com o FaunaGrid.
+            </div>
+
         </section>
 
-        <!-- ===================== OUTRAS FORMAS DE CONTATO ===================== -->
         <section class="secao-projeto" aria-labelledby="titulo-outros-contatos">
             <div class="bento bento-grande cartao">
                 <h2 id="titulo-outros-contatos">Outras formas de contato</h2>
@@ -89,7 +111,6 @@
 
     </main>
 
-    <!-- ===================== RODAPÉ ===================== -->
     <footer class="rodape">
         <div class="rodape-bloco">
             <p class="rodape-logo">FaunaGrid</p>
@@ -97,7 +118,6 @@
         </div>
     </footer>
 
-    <!-- JavaScript do site (efeitos nos botões e carrossel de imagens) -->
     <script src="script.js"></script>
 
 </body>
