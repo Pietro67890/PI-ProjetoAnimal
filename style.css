@@ -1,12 +1,3 @@
-/* ==========================================================
-   ATENÇÃO: este CSS é apenas um TESTE, com coisas simples,
-   feito só para dar uma noção de como o site ficaria
-   em formato Bento Grid.
-   Outro colaborador do grupo irá criar o CSS do zero.
-   ========================================================== */
-
-
-/* ---------- Cores (mude aqui para trocar o visual) ---------- */
 :root {
     --fundo: rgb(34, 41, 34);
     --cartao: rgb(48, 71, 45);
@@ -16,8 +7,6 @@
     --texto: aliceblue;
 }
 
-
-/* ---------- Base ---------- */
 * {
     box-sizing: border-box;
 }
@@ -48,17 +37,12 @@ figure {
     margin: 0;
 }
 
-/* Imagens ocupam uma caixa 3:2, mesmo sem a foto carregada */
 img {
     display: block;
     width: 100%;
     height: auto;
-    aspect-ratio: 3 / 2;
-    object-fit: cover;
-    background-color: var(--fundo);
 }
 
-/* Link de acessibilidade: só aparece ao usar o teclado */
 .pular-conteudo {
     position: absolute;
     left: -9999px;
@@ -72,8 +56,6 @@ img {
     color: var(--fundo);
 }
 
-
-/* ---------- Cabeçalho e menu ---------- */
 .cabecalho {
     display: flex;
     justify-content: space-between;
@@ -114,15 +96,12 @@ img {
     color: var(--fundo);
 }
 
-
-/* ---------- Bento Grid (base: 1 coluna, vale para celular) ---------- */
 .bento-grade {
     display: grid;
     grid-template-columns: 1fr;
     gap: 16px;
 }
 
-/* Cada cartão é uma "divisão da marmita" */
 .bento,
 .cartao {
     display: flex;
@@ -132,7 +111,6 @@ img {
     background-color: var(--cartao);
 }
 
-/* Cartões grandes ganham um tom mais claro */
 .bento-grande,
 .bento-alto {
     background-color: var(--cartao-claro);
@@ -148,8 +126,6 @@ img {
     margin: 0 0 8px;
 }
 
-
-/* ---------- Botão ---------- */
 .botao {
     display: inline-block;
     margin-top: 10px;
@@ -169,16 +145,16 @@ img {
     background-color: var(--destaque-claro);
 }
 
-/* Dentro dos cartões, o botão fica sempre no fim */
 .bento .botao,
 .cartao .botao {
     align-self: flex-start;
     margin-top: auto;
 }
 
-
-/* ---------- Início: hero ---------- */
 .secao-hero {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
     margin-bottom: 30px;
 }
 
@@ -195,10 +171,10 @@ img {
 
 .chamada {
     margin: 0;
+    color: var(--destaque-claro);
     font-size: 0.9rem;
     letter-spacing: 1px;
     text-transform: uppercase;
-    color: var(--destaque-claro);
 }
 
 .hero-fotos {
@@ -209,7 +185,6 @@ img {
 }
 
 .hero-fotos img {
-    aspect-ratio: 3 / 4;
     border-radius: 12px;
 }
 
@@ -219,8 +194,6 @@ img {
     font-size: 0.9rem;
 }
 
-
-/* ---------- Seções ---------- */
 .secao-introducao .bento,
 .secao-projeto .bento {
     margin: 20px 0;
@@ -245,15 +218,12 @@ ul.exemplos {
 
 .numero {
     margin-top: 0;
-    font-size: 1.5rem;
     color: var(--destaque-claro);
+    font-size: 1.5rem;
 }
 
-
-/* ---------- Rodapé ---------- */
 .rodape {
     display: grid;
-    grid-template-columns: 1fr;
     gap: 20px;
     margin-top: 50px;
     padding: 20px;
@@ -267,8 +237,6 @@ ul.exemplos {
     font-weight: bold;
 }
 
-
-/* ---------- Páginas de categoria (carnívoros, herbívoros, onívoros) ---------- */
 .animal {
     display: grid;
     grid-template-columns: 1fr;
@@ -277,10 +245,6 @@ ul.exemplos {
     padding: 20px;
     border-radius: 20px;
     background-color: var(--cartao);
-}
-
-.animal-foto {
-    cursor: pointer;
 }
 
 .animal-foto img {
@@ -318,8 +282,6 @@ ul.exemplos {
     margin-left: 15px;
 }
 
-
-/* ---------- Sobre nós ---------- */
 .equipe {
     display: grid;
     grid-template-columns: 1fr;
@@ -327,7 +289,7 @@ ul.exemplos {
 }
 
 .membro {
-    padding: 20px;
+    padding: 5px;
     border-radius: 20px;
     background-color: var(--cartao);
     text-align: center;
@@ -344,24 +306,20 @@ ul.exemplos {
     margin-bottom: 8px;
 }
 
-
-/* ---------- Glossário ---------- */
 .glossario {
     margin: 0;
 }
 
 .glossario dt {
     margin-top: 20px;
-    font-weight: bold;
     color: var(--destaque-claro);
+    font-weight: bold;
 }
 
 .glossario dd {
     margin: 5px 0 0;
 }
 
-
-/* ---------- Contato ---------- */
 .formulario {
     display: grid;
     grid-template-columns: 1fr;
@@ -379,8 +337,8 @@ ul.exemplos {
 
 .formulario legend {
     padding: 0 8px;
-    font-weight: bold;
     color: var(--destaque-claro);
+    font-weight: bold;
 }
 
 .formulario label {
@@ -401,32 +359,26 @@ ul.exemplos {
     font-family: inherit;
 }
 
-
-/* ==========================================================
-   TELAS GRANDES: aqui o Bento Grid de verdade aparece
-   (cartões de tamanhos diferentes em 4 colunas)
-   ========================================================== */
 @media (min-width: 801px) {
 
-    /* Grade de 4 colunas, preenchendo os buracos */
     .bento-grade {
         grid-template-columns: repeat(4, 1fr);
         grid-auto-flow: dense;
+        align-items: start;
     }
 
-    /* Tamanhos dos cartões */
     .bento-grande,
     .bento-largo {
         grid-column: span 2;
     }
 
     .bento-alto {
-        grid-row: span 2;
+        grid-row: auto;
     }
 
-    /* Hero: texto maior e fotos menores */
     .secao-hero {
-        grid-template-columns: 3fr 2fr;
+        grid-template-columns: 1fr 1fr;
+        align-items: stretch;
     }
 
     .secao-hero .bento-grande,
@@ -435,33 +387,34 @@ ul.exemplos {
         grid-row: auto;
     }
 
-    /* Categorias: 1 cartão alto à esquerda e 2 à direita
-       (também vale para a página "Sobre nós": 2 + 1 + 1) */
     .secao-categorias .bento:first-child {
         grid-column: span 2;
     }
 
     .categoria-carnivoros {
-        grid-row: span 2;
-    }
-
-    .categoria-herbivoros,
-    .categoria-onivoros {
         grid-column: span 2;
+        grid-row: auto;
     }
 
-    /* Números: o último cartão ocupa 2 colunas para fechar o bloco */
+    .categoria-herbivoros {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    .categoria-onivoros {
+        grid-column: span 4;
+        grid-row: auto;
+        align-self: start;
+    }
+
     .secao-numeros .bento:last-child {
         grid-column: span 2;
     }
 
-    /* Equipe: 4 integrantes lado a lado */
     .equipe {
         grid-template-columns: repeat(4, 1fr);
     }
 
-    /* Páginas de categoria: os animais viram cartões de tamanhos diferentes
-       (1º e 4º grandes, os outros menores) */
     main:has(.animal) {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
@@ -481,7 +434,6 @@ ul.exemplos {
         grid-template-columns: 1fr 2fr;
     }
 
-    /* Contato: dois blocos lado a lado */
     .formulario {
         grid-template-columns: 1fr 1fr;
     }
@@ -492,22 +444,15 @@ ul.exemplos {
     }
 }
 
-
-/* ==========================================================
-   EFEITOS DO JAVASCRIPT (classes ligadas e desligadas pelo script.js)
-   ========================================================== */
-
 .botao,
 .menu-principal a {
     transition: transform 0.15s, background-color 0.15s;
 }
 
-/* Mouse em cima do botão: sobe um pouquinho e cresce */
 .efeito-hover {
     transform: translateY(-3px) scale(1.05);
 }
 
-/* Botão do mouse apertado: o botão "afunda" */
 .efeito-clique {
     transform: scale(0.95);
 }
