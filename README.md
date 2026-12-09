@@ -23,7 +23,7 @@ O site tem como objetivo apresentar informações sobre o mundo animal, reunindo
 
 ##  Estrutura do projeto
 
-- `inicio.html` – Página inicial.
+- `index.html` – Página inicial.
 - `explorarAnimais.html` – Exploração dos animais.
 - `carnivoros.html` – Categoria dos carnívoros.
 - `herbivoros.html` – Categoria dos herbívoros.
@@ -38,7 +38,7 @@ O site tem como objetivo apresentar informações sobre o mundo animal, reunindo
 
 1. Baixe ou clone este repositório.
 2. Abra a pasta do projeto no Visual Studio Code.
-3. Abra o arquivo `inicio.html` no navegador.
+3. Abra o arquivo `index.html` no navegador.
 4. Navegue pelo site e explore suas funcionalidades.
 
 **Observação:** mantenha a pasta `imagens/` junto aos arquivos do projeto para que as imagens e os demais recursos visuais sejam carregados corretamente.
